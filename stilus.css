@@ -1,3 +1,7 @@
+body{
+    background-image: url(kepek/webaruhaz1_a.PNG);
+    color: yellow;
+}
 main{
     width: 100%;
     max-width: 1000px;
@@ -6,12 +10,25 @@ main{
 }
 main{
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
     grid-template-areas: 
-    "h h h"
-    "n n n"
-    "ar ar as"
-    "f f f";
+    "h h"
+    "n n"
+    "ar as"
+    "f f";
+}
+main, header, nav, article, aside, footer{
+    border: 1px solid black;
+    padding: 1px;
+    margin: 1px;
+    background-image: url(kepek/webaruhaz1_p.PNG);
+    color: yellow;
+}
+a{
+    color: yellow;
+}
+a:hover{
+    color:chartreuse
 }
 header{
     grid-area: h;
