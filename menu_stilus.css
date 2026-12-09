@@ -38,22 +38,22 @@ nav{
 }
 article{
     grid-area: ar;
+    background-color: white;
+    color: black;
 }
 table{
     width: 200px;
     height: 200px;
+    border-collapse: collapse;
 }
 tr td{
-    border-collapse: collapse;
-    background-color: lightgray;
+    background-color: yellow;
 }
 tr:nth-child(odd) td:nth-child(even){
-    border-collapse: collapse;
-    background-color: darkgray;
+    background-color: green;
 }
 tr:nth-child(even) td:nth-child(odd){
-    border-collapse: collapse;
-    background-color: darkgray;
+    background-color: green;
 }
 aside{
     grid-area: as;
