@@ -6,8 +6,8 @@ main, header, nav, article, aside, footer{
     border: 1px solid black;
     padding: 1px;
     margin: 1px;
-    background-color: green;
-    color: yellow;
+    background-color: lightblue;
+    color: black;
 }
 main{
     width: 100%;
@@ -78,6 +78,18 @@ footer{
 }
 .tarolo img{
     width:100%;
+}
+.a{
+    background-color: red;
+}
+.b{
+    background-color:blue ;
+}
+.c{
+    background-color:purple ;
+}
+.d{
+    background-color:green ;
 }
 @media screen and (max-width: 700px) {
     main{
