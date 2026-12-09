@@ -1,5 +1,5 @@
 body{
-    background-image: url(kepek/webaruhaz1_a.PNG);
+    background-color: blue;
     color: yellow;
 }
 main{
@@ -10,18 +10,20 @@ main{
 }
 main{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     grid-template-areas: 
     "h h"
     "n n"
     "ar as"
     "f f";
+    font-size: 20px;
+
 }
 main, header, nav, article, aside, footer{
     border: 1px solid black;
     padding: 1px;
     margin: 1px;
-    background-image: url(kepek/webaruhaz1_p.PNG);
+    background-color: green;
     color: yellow;
 }
 a{
@@ -38,12 +40,21 @@ nav{
 }
 article{
     grid-area: ar;
+    background-color: white;
+    color: black;
 }
 aside{
     grid-area: as;
 }
 footer{
     grid-area: f;
+}
+.tarolo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.tarolo img{
+    width:100%;
 }
 @media screen and (max-width: 700px) {
     main{
