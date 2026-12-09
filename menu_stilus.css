@@ -10,7 +10,7 @@ main{
 }
 main{
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 3fr 1fr;
     grid-template-areas: 
     "h h"
     "n n"
@@ -41,20 +41,7 @@ article{
     background-color: white;
     color: black;
 }
-table{
-    width: 200px;
-    height: 200px;
-    border-collapse: collapse;
-}
-tr td{
-    background-color: yellow;
-}
-tr:nth-child(odd) td:nth-child(even){
-    background-color: green;
-}
-tr:nth-child(even) td:nth-child(odd){
-    background-color: green;
-}
+
 aside{
     grid-area: as;
 }
