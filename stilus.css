@@ -45,12 +45,15 @@ tr:nth-child(even) td:nth-child(odd){
 ul{
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
+    list-style:none;
 }
 a{
     color: yellow;
+    text-decoration: none;
 }
 a:hover{
-    color:chartreuse
+    color:chartreuse;
+    text-decoration: none;
 }
 header{
     grid-area: h;
